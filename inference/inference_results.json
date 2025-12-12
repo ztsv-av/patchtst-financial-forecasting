@@ -1,0 +1,52 @@
+{
+    "baseline": {
+        "price_MAE": 0.4102928142194571,
+        "price_MAPE": 0.8052321716887798,
+        "label_loss": -1
+    },
+    "1_price_default": {
+        "price_MAE": 0.45256190907078164,
+        "price_MAPE": 0.8898484762778316,
+        "label_loss": 1.1025596857070923
+    },
+    "1_price_custom": {
+        "price_MAE": 0.48196280607453573,
+        "price_MAPE": 0.9453546957400996,
+        "label_loss": 1.1016863584518433
+    },
+    "1_all_default": {
+        "price_MAE": 0.5752826377808603,
+        "price_MAPE": 1.1200434721803194,
+        "label_loss": 1.1302320957183838
+    },
+    "1_all_custom": {
+        "price_MAE": 0.5612812817724327,
+        "price_MAPE": 1.0994607626607134,
+        "label_loss": 1.1151070594787598
+    },
+    "3_price_default": {
+        "price_MAE": 0.5417948475080263,
+        "price_MAPE": 1.0693657588618277,
+        "label_loss": 1.0855910778045654
+    },
+    "3_price_custom": {
+        "price_MAE": 0.6101997079464458,
+        "price_MAPE": 1.204441719843475,
+        "label_loss": 1.064014196395874
+    },
+    "tsai_baseline": {
+        "price_MAE": 1.24974896244277,
+        "price_MAPE": 1.1807825940435903,
+        "label_loss": -1
+    },
+    "tsai_3_price_default": {
+        "price_MAE": 1.35139166230711,
+        "price_MAPE": 1.277602128063993,
+        "label_loss": -1
+    },
+    "tsai_3_price_custom": {
+        "price_MAE": 1.3765136725538623,
+        "price_MAPE": 1.3075203946396508,
+        "label_loss": -1
+    }
+}

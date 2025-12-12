@@ -1,0 +1,14 @@
+{
+    "models_new/1_price_default": {
+        "price_MAE": 0.003490465460345149,
+        "price_MAPE": 1.1239324696362019
+    },
+    "baseline": {
+        "price_MAE": 0.0030998485162854195,
+        "price_MAPE": 1.0016882792115211
+    },
+    "models_new/1_price_custom": {
+        "price_MAE": 0.0035001407377421856,
+        "price_MAPE": 1.1273660697042942
+    }
+}
